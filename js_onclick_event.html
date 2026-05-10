@@ -1,0 +1,15 @@
+<!DOCTYPE html>
+<html>
+<body>
+ <p id="IN">click me</p>
+
+ <script>
+    document.getElementById("IN").onclick = function(){
+        myFun()
+    };
+    function myFun() {
+        document.getElementById("IN").innerHTML = "u clicked";
+  }
+ </script>
+</body>
+</html>
